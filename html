@@ -1,0 +1,22 @@
+ <html>
+<head>
+  <title>Random Popup Demo</title>
+  <script>
+    const messages = [
+      "Did you drink water today?",
+      "Fun fact: Bananas are berries!",
+      "Keep smiling 😊",
+      "Cats sleep 70% of their lives.",
+      "JavaScript was made in just 10 days!"
+    ];
+
+    function showRandomPopup() {
+      const msg = messages[Math.floor(Math.random() * messages.length)];
+      alert(msg);
+    }
+
+    function startPopups() {
+      setInterval(showRandomPopup, 5000); // one every 5 seconds
+    }
+  </script>
+</html>
